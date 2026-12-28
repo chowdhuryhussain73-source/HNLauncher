@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_midnight_deep">#040916</color>
+    <color name="bg_midnight">#07122B</color>
+    <color name="bg_card">#D80A1F46</color>
+    <color name="bg_card_focused">#E60E2B5C</color>
+    <color name="accent_cyan">#00E5FF</color>
+    <color name="accent_cyan_soft">#40F0FF</color>
+    <color name="accent_cyan_glow">#3300E5FF</color>
+    <color name="border_subtle">#2E00E5FF</color>
+    <color name="text_primary">#F2F8FF</color>
+    <color name="text_secondary">#99B9DC</color>
+    <color name="text_muted">#6685AC</color>
+</resources>
